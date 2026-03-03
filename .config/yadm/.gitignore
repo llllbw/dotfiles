@@ -1,0 +1,32 @@
+# 密钥
+.ssh/
+
+# 缓存
+.cache/
+
+# 状态/历史
+.local/state/
+
+# 程序数据（git clone 的，由 bootstrap 安装）
+.local/share/fzf/
+.local/share/zsh/plugins/
+.local/share/nvim/
+.local/share/yadm/
+
+# 运行时/临时
+.vscode-server/
+.claude/
+.cline/
+.dotnet/
+.landscape/
+
+# 系统标记文件
+.motd_shown
+.sudo_as_admin_successful
+.Xauthority
+
+# 编译缓存
+.zcompdump*
+
+# 工作项目
+workset/
